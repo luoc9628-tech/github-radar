@@ -1,0 +1,22 @@
+{
+  "queries": [
+    {"name": "AI Agent 与自动化", "terms": "agent OR automation", "sort": "stars", "stars": "20..10000"},
+    {"name": "AI 图像视频音频", "terms": "image OR video OR audio", "sort": "stars", "stars": ">=20"},
+    {"name": "SaaS 与桌面效率", "terms": "saas OR desktop OR productivity", "sort": "updated", "stars": "20..3000"},
+    {"name": "开发工具与低代码", "terms": "developer-tools OR low-code", "sort": "stars", "stars": ">=20"},
+    {"name": "低 Star 新秀", "terms": "", "sort": "updated", "stars": "20..500"},
+    {"name": "跨领域热门新项目", "terms": "", "sort": "stars", "stars": ">=100"}
+  ],
+  "watchlist": ["n8n-io/n8n", "langgenius/dify"],
+  "candidate_limit": 40,
+  "detail_limit": 15,
+  "search_pages": 1,
+  "activity_pages": 2,
+  "max_requests": 200,
+  "max_wait_seconds": 65,
+  "min_request_interval": 0.25,
+  "max_metadata_age_hours": 48,
+  "daily_count": 10,
+  "weekly_count": 5,
+  "mature_report_limit": 1
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-radar"
+version = "0.1.0b1"
+description = "Monitor public GitHub repositories and generate evidence-linked daily and weekly reports."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/luoc9628-tech/github-radar"
+Issues = "https://github.com/luoc9628-tech/github-radar/issues"
+
+[project.scripts]
+github-radar = "radar.cli:main"
+
+[tool.setuptools]
+packages = ["radar", "radar.config"]
+package-dir = {"radar.config" = "config"}
+
+[tool.setuptools.package-data]
+"radar.config" = ["radar.json"]
